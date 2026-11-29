@@ -24,6 +24,11 @@
 - Interested in building backend applications, working with data, and deploying software services.
 - Practical experience with Python, Java, SQL databases, REST APIs, Docker, and Linux.
 
+### Badges & Achievements
+
+<a href="https://cloud.layer5.io/user/c55cb82d-464b-4103-9a03-7019a9cce1cf?tab=badges&badge=first-design">
+  <img width="175" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Layer5 First Design Badge"/>
+</a>
 
 ### Languages and Tools
 
