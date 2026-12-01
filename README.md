@@ -78,7 +78,6 @@
 ### GitHub
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DerickDidas&show_icons=true&hide_border=true&theme=default" alt="Derick's GitHub statistics"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DerickDidas&layout=compact&hide_border=true&theme=default" alt="Most used languages"/>
 </p>
 
