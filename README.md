@@ -73,15 +73,6 @@
 
 *Explore my repositories for source code, implementation details, and project documentation.*
 
----
-
-### GitHub
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DerickDidas&layout=compact&hide_border=true&theme=default" alt="Most used languages"/>
-</p>
-
----
 
 ### Connect
 
